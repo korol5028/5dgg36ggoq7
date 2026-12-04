@@ -1,4 +1,3 @@
-#profile-title: vpn frankenshetein
 {
   "log": { "loglevel": "warning" },
   "inbounds": [
