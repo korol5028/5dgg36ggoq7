@@ -1,6 +1,3 @@
-#profile-title: VPN-FRANKENSTEIN
-#announce: Бесплатная VPN-подписка 🧬 | Admin:@chell526 | TG:@umbabotivpn | legend:@halyava_vpnz
-#support-url: https://t.me/umbabotivpn
 {
   "api": {
     "listen": "[::1]:10085",
