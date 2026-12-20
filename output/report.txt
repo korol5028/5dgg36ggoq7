@@ -1,14 +1,14 @@
-OK     113  https://sub.vlessfo.ru/vlessforu/working_configs.txt
+OK     239  https://sub.vlessfo.ru/vlessforu/working_configs.txt
 OK       4  https://bit.ly/SubMain
 FAIL https://github.com/theakres/VPN/raw/main/all: HTTP Error 404: Not Found
-OK      39  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
+OK      61  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
 FAIL https://bit.ly/SubscribeMirror#PieProject: HTTP Error 404: Not Found
 OK      56  https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt
 FAIL https://pozor.bond/sub/aeryxvpn: HTTP Error 404: Not Found
 OK      28  https://tgmansion.fun/sub/4a37e8e90b4f8331
-обновлено: 2026-12-20 18:44 UTC
-уникальных серверов скачано: 214
-из них в автовыборе: 210
-отвечают по TCP: 161 из 210 (hysteria/UDP не проверяются)
+обновлено: 2026-12-20 22:12 UTC
+уникальных серверов скачано: 362
+из них в автовыборе: 356
+отвечают по TCP: 297 из 356 (hysteria/UDP не проверяются)
 записей в подписке: 20
 набор серверов у всех записей одинаковый: да
