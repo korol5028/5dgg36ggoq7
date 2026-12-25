@@ -1,14 +1,14 @@
-OK     238  https://sub.vlessfo.ru/vlessforu/working_configs.txt
+OK     218  https://sub.vlessfo.ru/vlessforu/working_configs.txt
 OK       4  https://bit.ly/SubMain
 FAIL https://github.com/theakres/VPN/raw/main/all: HTTP Error 404: Not Found
-OK       0  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
+FAIL https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl: <urlopen error timed out>
 FAIL https://bit.ly/SubscribeMirror#PieProject: HTTP Error 404: Not Found
 OK      56  https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt
 FAIL https://pozor.bond/sub/aeryxvpn: HTTP Error 404: Not Found
 FAIL https://tgmansion.fun/sub/4a37e8e90b4f8331: <urlopen error timed out>
-обновлено: 2026-12-25 16:22 UTC
-уникальных серверов скачано: 272
-из них в автовыборе: 267
-отвечают по TCP: 191 из 267 (hysteria/UDP не проверяются)
+обновлено: 2026-12-25 21:29 UTC
+уникальных серверов скачано: 252
+из них в автовыборе: 247
+отвечают по TCP: 189 из 247 (hysteria/UDP не проверяются)
 записей в подписке: 20
 набор серверов у всех записей одинаковый: да
