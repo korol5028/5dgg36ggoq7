@@ -567,7 +567,7 @@ def main() -> None:
     if _names().get("author"):  # последняя запись: подпись автора (внутри тот же автовыбор)
         entries.append(("author", None, base))
     # служебная запись: Happ не показывает её как сервер, поле ниже читается как описание подписки
-    info = {"remarks": CFG.get("info_title", ""), "description": CFG.get("info_description", ""), "outbounds": []}
+    info = None  # служебная запись с пустыми outbounds могла ронять Happ; выключено
     configs = []
     for kind, arg, own in entries:
         if CFG.get("same_auto", True):
@@ -590,7 +590,7 @@ def main() -> None:
         f"записей в подписке: {len(configs)}",
         f"набор серверов у всех записей одинаковый: {'да' if same else 'НЕТ'}",
     ]), encoding="utf-8")
-    (OUT / "happ.json").write_text(json.dumps([info] + configs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "happ.json").write_text(json.dumps(([info] if info else []) + configs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Итого записей: {len(configs)}, в автовыборе серверов: {len(all_cfg['outbounds']) - 2}, всего: {len(pairs)}, из них LTE: {len(lte)}")
 
 
