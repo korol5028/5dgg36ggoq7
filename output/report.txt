@@ -7,12 +7,12 @@ OK      56  https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt
 FAIL https://pozor.bond/sub/aeryxvpn: HTTP Error 404: Not Found
 FAIL https://tgmansion.fun/sub/4a37e8e90b4f8331: <urlopen error timed out>
 OK      26  https://notfreesubnewcode.newcodevless.workers.dev/3c0d5cf434d9be6230e74c0ac9c014b0c17c4990b27ef7141b6a290ce0fb7c56
-OK      25  https://gidroksi.fun/free
+OK      21  https://gidroksi.fun/free
 OK       0  https://sub.safecdn.eu.cc/sub
 FAIL https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven: HTTP Error 404: Not Found
-OK       6  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn
-обновлено: 2026-12-27 12:37 UTC
-уникальных серверов скачано: 353
+FAIL https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn: HTTP Error 503: Backend.max_conn reached
+обновлено: 2026-12-27 13:00 UTC
+уникальных серверов скачано: 342
 из них в автовыборе: 40
 xray не найден: пинг через прокси не измерен, состав и порядок серверов не менялись
 записей в подписке: 20
