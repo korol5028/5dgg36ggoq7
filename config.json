@@ -7,7 +7,12 @@
     "https://bit.ly/SubscribeMirror#PieProject",
     "https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt",
     "https://pozor.bond/sub/aeryxvpn",
-    "https://tgmansion.fun/sub/4a37e8e90b4f8331"
+    "https://tgmansion.fun/sub/4a37e8e90b4f8331",
+    "https://notfreesubnewcode.newcodevless.workers.dev/3c0d5cf434d9be6230e74c0ac9c014b0c17c4990b27ef7141b6a290ce0fb7c56",
+    "https://gidroksi.fun/free",
+    "https://sub.safecdn.eu.cc/sub",
+    "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
+    "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn"
   ],
   "max_entries": 20,
   "max_per_group": 100,
@@ -205,8 +210,51 @@
   "lte_groups": 5,
   "lte_group_name": "🇪🇺LTE {n}",
   "same_auto": true,
-  "all_max": 0,
-  "check_alive": true,
+  "all_max": 40,
+  "check_alive": false,
   "drop_dead": false,
-  "own_first_server": true
+  "own_first_server": true,
+  "names": {
+    "all": "⚡ Автовыбор | Все",
+    "lte_auto": "🇪🇺 📶 Автовыбор | LTE",
+    "lte_n": "🇪🇺 🔥 LTE - вариант {n}",
+    "country": "{flag} {emoji} {country} - {label}",
+    "labels": {
+      "tcp-reality": [
+        "⭐",
+        "Надёжный"
+      ],
+      "tcp-tls": [
+        "⭐",
+        "Надёжный"
+      ],
+      "grpc": [
+        "⚡",
+        "Скоростной"
+      ],
+      "xhttp": [
+        "🔥",
+        "Резервный"
+      ],
+      "ws": [
+        "🔥",
+        "Запасной"
+      ],
+      "hysteria": [
+        "🚀",
+        "UDP"
+      ]
+    },
+    "author": "Автор подписки @vpnradarnet"
+  },
+  "info_title": "VPN Frankenstein",
+  "info_description": "Создатель @vpnradarnet",
+  "ping_url": "http://www.gstatic.com/generate_204",
+  "ping_timeout": 6,
+  "max_ping_ms": 3000,
+  "proxy_check_max": 4000,
+  "proxy_check_seconds": 900,
+  "proxy_check_batch": 150,
+  "keep_ru_sni_dead": true,
+  "xray_path": "xray"
 }
