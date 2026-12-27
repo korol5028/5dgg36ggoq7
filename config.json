@@ -210,7 +210,7 @@
   "lte_groups": 5,
   "lte_group_name": "🇪🇺LTE {n}",
   "same_auto": true,
-  "all_max": 40,
+  "all_max": 20,
   "check_alive": true,
   "drop_dead": true,
   "own_first_server": true,
@@ -257,5 +257,8 @@
   "proxy_check_batch": 40,
   "keep_ru_sni_dead": true,
   "xray_path": "xray",
-  "proxy_check_workers": 20
+  "proxy_check_workers": 20,
+  "exclude_protocols": [
+    "hysteria"
+  ]
 }

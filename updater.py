@@ -542,6 +542,7 @@ def main() -> None:
     suffix = CFG.get("name_suffix", "")
     title = lambda t: f"{t} {suffix}".strip()
 
+    pairs = [p for p in pairs if p[1].get("protocol") not in CFG.get("exclude_protocols", ["hysteria"])]  # UDP/hysteria часто ломают Happ
     base = mix(pairs)[:CFG.get("all_max") or None]  # общий набор серверов для всех записей
     entries = [("all", None, base)]  # (вид записи, параметр названия, свои серверы)
     lte = [p for p in pairs if p[3]]
