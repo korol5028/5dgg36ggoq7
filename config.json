@@ -211,8 +211,8 @@
   "lte_group_name": "🇪🇺LTE {n}",
   "same_auto": true,
   "all_max": 40,
-  "check_alive": false,
-  "drop_dead": false,
+  "check_alive": true,
+  "drop_dead": true,
   "own_first_server": true,
   "names": {
     "all": "⚡ Автовыбор | Все",
@@ -250,11 +250,12 @@
   "info_title": "VPN Frankenstein",
   "info_description": "Создатель @vpnradarnet",
   "ping_url": "http://www.gstatic.com/generate_204",
-  "ping_timeout": 6,
+  "ping_timeout": 8,
   "max_ping_ms": 3000,
   "proxy_check_max": 4000,
   "proxy_check_seconds": 900,
-  "proxy_check_batch": 150,
+  "proxy_check_batch": 40,
   "keep_ru_sni_dead": true,
-  "xray_path": "xray"
+  "xray_path": "xray",
+  "proxy_check_workers": 20
 }

@@ -392,8 +392,15 @@ def sort_alive(pairs: list):
             seen.add(k)
             pending.append((i, p[1]))
     res = {}
-    for a in range(0, len(pending), batch):
-        _measure(xray, pending[a:a + batch], port0, url, timeout, deadline, res)
+    # как в halyava_vpn/pinger.py: пачки маленькие (каждая — свой Xray с отдельными SOCKS-портами),
+    # пачки идут параллельно, общий бюджет времени ограничивает проверку
+    starts = list(range(0, len(pending), batch))
+    workers = max(CFG.get("proxy_check_workers", 20), 1)
+    with ThreadPoolExecutor(workers) as ex:
+        futs = [ex.submit(_measure, xray, pending[a:a + batch], port0 + a, url, timeout, deadline, res)
+                for a in starts]
+        for f in futs:
+            f.result()
     for i, ob in pending:
         if i in res:
             _PING_CACHE[_ob_key(ob)] = res[i]
