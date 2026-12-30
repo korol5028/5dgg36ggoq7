@@ -5,14 +5,23 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install Xray
+        run: |
+          curl -sSL -o xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          unzip -q -o xray.zip xray
+          chmod +x xray
       - run: mkdir -p output && python updater.py
       - run: |
           git config user.name "sub-bot"
