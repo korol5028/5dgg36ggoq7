@@ -342,7 +342,6 @@ def _run_batch(xray: str, items: list, port0: int, url: str, timeout: float) -> 
     try:
         for _ in range(80):  # ждём, пока Xray поднимет порты (до 8 с)
             if proc.poll() is not None:
-                global _XRAY_ERR
                 tail = errlog.read_text(encoding="utf-8", errors="ignore").strip().splitlines()
                 _XRAY_ERR = (tail[-1] if tail else f"код {proc.returncode}")[:200]
                 raise _XrayFail()
@@ -377,6 +376,7 @@ def _measure(xray: str, items: list, port0: int, url: str, timeout: float, deadl
 
 
 def sort_alive(pairs: list):
+    global _XRAY_ERR
     """Пинг каждого сервера через прокси (GET, как в Happ): рабочие по возрастанию пинга, нерабочие и
     слишком медленные убираются (drop_dead). «Белые» серверы с российским SNI не убираем: с GitHub
     они могут не отвечать, хотя у тебя работают. Первый сервер становится запасным в автовыборе."""
@@ -406,7 +406,11 @@ def sort_alive(pairs: list):
         futs = [ex.submit(_measure, xray, pending[a:a + batch], port0 + a, url, timeout, deadline, res)
                 for a in starts]
         for f in futs:
-            f.result()
+            try:
+                f.result()
+            except Exception as e:  # нет xray, битый конфиг и т.п. — не роняем сборку
+                global _XRAY_ERR
+                _XRAY_ERR = f"{type(e).__name__}: {e}"[:200]
     for i, ob in pending:
         if i in res:
             _PING_CACHE[_ob_key(ob)] = res[i]
