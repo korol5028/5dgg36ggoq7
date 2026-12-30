@@ -1,7 +1,7 @@
 OK     309  https://sub.vlessfo.ru/vlessforu/working_configs.txt
 OK       4  https://bit.ly/SubMain
 FAIL https://github.com/theakres/VPN/raw/main/all: HTTP Error 404: Not Found
-FAIL https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl: <urlopen error timed out>
+OK       0  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
 FAIL https://bit.ly/SubscribeMirror#PieProject: HTTP Error 404: Not Found
 OK      56  https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt
 FAIL https://pozor.bond/sub/aeryxvpn: HTTP Error 404: Not Found
@@ -11,9 +11,12 @@ OK      55  https://gidroksi.fun/free
 OK       0  https://sub.safecdn.eu.cc/sub
 FAIL https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven: HTTP Error 404: Not Found
 OK      29  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn
-обновлено: 2026-12-30 03:22 UTC
-уникальных серверов скачано: 447
-из них в автовыборе: 20
+OK      25  https://zero-sub-vpn-f7zn.vercel.app/api/sub?key=bunker2026
+OK       1  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum
+OK       4  https://pozor.bond/sub/crya13fnly
 xray не найден: пинг через прокси не измерен, состав и порядок серверов не менялись
-записей в подписке: 20
+обновлено: 2026-12-30 03:46 UTC
+серверов скачано (без дублей): 477
+подошли для автовыбора: 358
+записей в xray.json: 20
 набор серверов у всех записей одинаковый: НЕТ
