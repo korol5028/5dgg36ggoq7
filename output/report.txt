@@ -1,4 +1,4 @@
-OK     309  https://sub.vlessfo.ru/vlessforu/working_configs.txt
+OK     286  https://sub.vlessfo.ru/vlessforu/working_configs.txt
 OK       4  https://bit.ly/SubMain
 FAIL https://github.com/theakres/VPN/raw/main/all: HTTP Error 404: Not Found
 OK       0  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
@@ -14,9 +14,9 @@ OK      29  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/all
 OK      25  https://zero-sub-vpn-f7zn.vercel.app/api/sub?key=bunker2026
 OK       1  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum
 OK       4  https://pozor.bond/sub/crya13fnly
-xray не найден: пинг через прокси не измерен, состав и порядок серверов не менялись
-обновлено: 2026-12-30 03:46 UTC
-серверов скачано (без дублей): 477
-подошли для автовыбора: 358
-записей в xray.json: 20
+обновлено: 2026-12-30 03:58 UTC
+уникальных серверов скачано: 462
+из них в автовыборе: 30
+xray не запустился, пинг не применён: FileNotFoundError: [Errno 2] No such file or directory: 'xray'
+записей в подписке: 20
 набор серверов у всех записей одинаковый: НЕТ
